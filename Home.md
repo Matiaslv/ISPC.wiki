@@ -32,5 +32,27 @@ desliga esa responsabilidad en un contrato al usuario del servidor.
 # Retrospectiva 
 
 ## Cierre de Sprint 1
+
+
+### Que salió Bien
+
+* pudimos cumplir con todas las tareas a realizar 
+* la predisposición de algunos participantes del grupo que ayudo a
+* terminar las tareas
+* los participantes activos en el grupo terminaron sus tareas a tiempo 
+
+### Que podemos mejorar
+
+* organizarnos para que todos puedan participar por igual 
+* Mejorar la comunicación 
+* ayudarnos con las dudas y problemas que surjan a cada participante del grupo
+
+### Plan de accion
+
+* pactar un horario de Reunión para que todos los participantes puedan estar presentes
+
+* mantenernos comunicados día a día para ver como va creciendo el trabajo de cada uno y así poder ayudar en caso de surgir algún
+* problema
+
 [Sprint1.pdf](https://github.com/Matiaslv/ISPC/files/9333966/Sprint1.pdf)
 
