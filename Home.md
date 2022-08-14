@@ -54,5 +54,6 @@ desliga esa responsabilidad en un contrato al usuario del servidor.
 * mantenernos comunicados día a día para ver como va creciendo el trabajo de cada uno y así poder ayudar en caso de surgir algún
 * problema
 
+### Descarga de archivo completo.
 [Sprint1.pdf](https://github.com/Matiaslv/ISPC/files/9333966/Sprint1.pdf)
 
