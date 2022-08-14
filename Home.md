@@ -1,5 +1,7 @@
 Bienvenido al ISPC wiki!
-# Actividad Grupal Ética y Deontología Profesional
+# Actividad Grupal 
+
+## Ética y Deontología Profesional
 
 
 1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
